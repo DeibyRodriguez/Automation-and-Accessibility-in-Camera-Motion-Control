@@ -1,0 +1,33 @@
+fila_csv,Year,Cited by,Title,DOI
+7,2016,3,Firefighting robot with video full-closed loop control,10.2495/SAFE-V6-N2-254-269
+8,2023,0,Demo: I Am a Robot: First-person Robotic Arm Control with Hand Motions in Virtual Reality,10.1145/3544793.3560328
+10,2016,0,FPGA-based image analyzer for calibration of stereo vision rigs,10.1109/RTC.2016.7543175
+14,2025,0,DuqueXII: a Robotics-Based Approach for Mitigating Domestic Accidents in Early Childhood,10.1109/CCAC64704.2025.11259224
+16,2015,39,Aerial image registration for tracking,10.1109/TGRS.2014.2356177
+17,2024,16,"HapticWhirl, a Flywheel-Gimbal Handheld Haptic Controller for Exploring Multimodal Haptic Feedback",10.3390/s24030935
+19,2019,3,Deep motion model for pedestrian tracking in 360 degrees videos,10.1007/978-3-030-30642-7_4
+31,2024,3,Sparse 3D Reconstruction via Object-Centric Ray Sampling,10.1109/3DV62453.2024.00144
+32,2025,1,Region Proposal Exploration for Extending Perspective Detection to Panoramic Detection,10.1109/CSECS64665.2025.11009503
+39,2025,0,Fine-Grained Body Part Control in Text-Driven Motion Synthesis with Interactive Intention,10.1109/ICME59968.2025.11209885
+45,2024,12,A Deep Learning Approach of Intrusion Detection and Tracking with UAV-Based 360° Camera and 3-Axis Gimbal,10.3390/drones8020068
+50,2021,35,An Over-Actuated Multi-Rotor Aerial Vehicle with Unconstrained Attitude Angles and High Thrust Efficiencies,10.1109/LRA.2021.3095035
+52,2017,14,Classification and tracking of traffic scene objects with hybrid camera systems,10.1109/ITSC.2017.8317588
+60,2021,2,Real-time object detection and geolocation using 3D calibrated camera/LiDAR pair,10.1117/12.2586043
+64,2018,8,Pedestrian Tracking in 360 Video by Virtual PTZ Cameras,10.1109/RTSI.2018.8548499
+66,2024,2,Head rotations follow those of a truncated Fick gimbal during an auditory-guided visual search task,10.1152/jn.00298.2024
+67,2023,26,Design and Longitudinal Dynamics Decoupling Control of a Tilt-Rotor Aerial Vehicle With High Maneuverability and Efficiency,10.1109/LRA.2022.3231826
+68,2019,0,Oriole,
+70,2019,1,Wireless control of unmanned vehicle for surveillance using virtual reality technology,10.1109/GUCON.2018.8674903
+71,2019,4,Adaptive projection augmented reality with object recognition based on deep learning,10.1145/3308557.3308678
+75,2020,9,"Robot DE NIRO: A Human-Centered, Autonomous, Mobile Research Platform for Cognitively-Enhanced Manipulation",10.3389/frobt.2020.00066
+86,2025,0,Motion Planning and Control of an Overactuated 4-Wheel Drive with Constrained Independent Steering,10.1109/ICAR65334.2025.11338621
+94,2020,2,Nonlinear model-based control design for a hydraulically actuated spherical wrist,10.1115/FPMC2019-1663
+102,2018,0,Development of audio-visual model and algorithm for human control of mobile robot motion with combined recognition of voice and gesture commands,
+104,2022,4,WLTOG: An optimization approach for wild large-range target omnidirectional geolocation based on monocular PTZ camera,10.1111/tgis.12991
+105,2015,1,3-D image conversion into video using PLC SCADA by time lapse technique,10.1109/RDCAPE.2015.7281387
+113,2022,13,Study on Intelligent Facial Expressions of Humanoid Robot,10.1109/ICIRCA54612.2022.9985508
+123,2025,1,Attentional Language Modeling for Text to 3D Generation,10.1109/NILES68063.2025.11232051
+129,2025,1,A Compact Fan-Beam Steering Antenna With Omnidirectional Coverage in the 300 GHz Range,10.1109/ICMMTS62835.2025.10926013
+140,2022,0,Simulation and Validation of A Dual-motor Coupled Joint Actuator,10.1109/ICMSR2020.2022.00009
+141,2018,9,Instant SLAM initialization for outdoor omnidirectional augmented reality,10.1145/3205326.3205359
+144,2018,9,Application of open-source software in community heritage resources management,10.3390/ijgi7110426

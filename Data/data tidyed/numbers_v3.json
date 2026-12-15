@@ -1,0 +1,763 @@
+{
+ "n_docs": 115,
+ "citations": 1730,
+ "mean": 15.04,
+ "median": 6.0,
+ "scopus_docs": 111,
+ "wos_docs": 38,
+ "both": 34,
+ "wos_only": 4,
+ "no_doi": 6,
+ "no_country": 1,
+ "cit_by_group": {
+  "both": 1031,
+  "scopus_only": 682,
+  "wos_only": 17
+ },
+ "doc_types": {
+  "Conference paper": 70,
+  "Article": 45
+ },
+ "wos_only_docs": [
+  {
+   "SR": "REGENSKY A, 2023, IEEE ACCESS",
+   "title": "MULTI-MODEL MOTION PREDICTION FOR 360-DEGREE VIDEO COMPRESSION",
+   "year": 2023,
+   "source_title": "IEEE ACCESS",
+   "country": "GERMANY",
+   "cited_by": 8,
+   "document_type": "ARTICLE"
+  },
+  {
+   "SR": "LONG MM, 2022, HARDWAREX",
+   "title": "PIRAMID: A COMPACT RASPBERRY PI IMAGING BOX TO AUTOMATE SMALL-SCALE TIME-LAPSE DIGITAL ANALYSIS, SUITABLE FOR LABORATORY AND FIELD USE",
+   "year": 2022,
+   "source_title": "HARDWAREX",
+   "country": "UNITED KINGDOM",
+   "cited_by": 8,
+   "document_type": "ARTICLE"
+  },
+  {
+   "SR": "SAVARDI M, 2023, DATA BRIEF",
+   "title": "CINESCALE2: A DATASET OF CINEMATIC CAMERA FEATURES IN MOVIES",
+   "year": 2023,
+   "source_title": "DATA BRIEF",
+   "country": "ITALY; HUNGARY; ITALY",
+   "cited_by": 1,
+   "document_type": "ARTICLE; DATA PAPER"
+  },
+  {
+   "SR": "JUNAEDI H, 2018, INT J COMPUT SCI NET",
+   "title": "CAMERA PLACEMENT BASED ON DIRECTOR'S STYLE USING FUZZY LOGIC",
+   "year": 2018,
+   "source_title": "INT J COMPUT SCI NET",
+   "country": "INDONESIA; INDONESIA; INDONESIA",
+   "cited_by": 0,
+   "document_type": "ARTICLE"
+  }
+ ],
+ "quartile_status": {
+  "quartile": 51,
+  "not_in_sjr": 43,
+  "no_quartile": 21
+ },
+ "quartiles": {
+  "Q1": 32,
+  "Q2": 13,
+  "Q3": 5,
+  "Q4": 1
+ },
+ "no_issn": 38,
+ "annual": {
+  "year": [
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "total": [
+   7,
+   5,
+   11,
+   8,
+   16,
+   8,
+   12,
+   10,
+   16,
+   8,
+   14
+  ],
+  "scopus": [
+   7,
+   5,
+   11,
+   7,
+   16,
+   8,
+   12,
+   9,
+   14,
+   8,
+   14
+  ],
+  "wos": [
+   1,
+   1,
+   3,
+   4,
+   3,
+   5,
+   4,
+   6,
+   8,
+   1,
+   2
+  ],
+  "total_citations": [
+   171,
+   89,
+   220,
+   155,
+   379,
+   260,
+   217,
+   62,
+   82,
+   33,
+   62
+  ]
+ },
+ "cagr": 7.18,
+ "periods": {
+  "P1": {
+   "docs": 31,
+   "cit": 635,
+   "cpd": 20.48,
+   "top": [
+    {
+     "SR": "NAGELI T, 2017, IEEE ROBOT AUTOM LET",
+     "title": "REAL-TIME MOTION PLANNING FOR AERIAL VIDEOGRAPHY WITH DYNAMIC OBSTACLE AVOIDANCE AND VIEWPOINT OPTIMIZATION",
+     "cited_by": 165,
+     "year": 2017
+    },
+    {
+     "SR": "JOSHI N, 2015, ACM T GRAPHIC",
+     "title": "REAL-TIME HYPERLAPSE CREATION VIA OPTIMAL FRAME SELECTION",
+     "cited_by": 88,
+     "year": 2015
+    },
+    {
+     "SR": "LI D, 2018, ACM T GRAPHIC",
+     "title": "SCENE-AWARE AUDIO FOR 360 VIDEOS",
+     "cited_by": 57,
+     "year": 2018
+    },
+    {
+     "SR": "LEE J, 2016, IEEE T VIS COMPUT GR",
+     "title": "MOTION EFFECTS SYNTHESIS FOR 4D FILMS",
+     "cited_by": 51,
+     "year": 2016
+    },
+    {
+     "SR": "XIE K, 2018, ACM T GRAPHIC",
+     "title": "CREATING AND CHAINING CAMERA MOVES FOR QUADROTOR VIDEOGRAPHY",
+     "cited_by": 41,
+     "year": 2018
+    },
+    {
+     "SR": "GALVANE Q, 2015",
+     "title": "CAMERA-ON-RAILS: AUTOMATED COMPUTATION OF CONSTRAINED CAMERA PATHS",
+     "cited_by": 35,
+     "year": 2015
+    },
+    {
+     "SR": "GEBHARDT C, 2018, ACM T GRAPHIC",
+     "title": "OPTIMIZING FOR AESTHETICALLY PLEASING QUADROTOR CAMERA MOTION",
+     "cited_by": 31,
+     "year": 2018
+    },
+    {
+     "SR": "ENGELHARDT T, 2016",
+     "title": "FLATNESS-BASED CONTROL FOR A QUADROTOR CAMERA HELICOPTER USING MODEL PREDICTIVE CONTROL TRAJECTORY GENERATION",
+     "cited_by": 26,
+     "year": 2016
+    },
+    {
+     "SR": "MARTIN-BRUALLA R, 2015, PROC IEEE INT CONF COMPUT VIS",
+     "title": "3D TIME-LAPSE RECONSTRUCTION FROM INTERNET PHOTOS",
+     "cited_by": 17,
+     "year": 2015
+    },
+    {
+     "SR": "ARCIDIACONO G, 2015",
+     "title": "REALITY AND ILLUSION IN VIRTUAL STUDIOS: AXIOMATIC DESIGN APPLIED TO TELEVISION RECORDING",
+     "cited_by": 17,
+     "year": 2015
+    },
+    {
+     "SR": "LI K, 2017, IEEE T IMAGE PROCESS",
+     "title": "VIDEOGRAPHY-BASED UNCONSTRAINED VIDEO ANALYSIS",
+     "cited_by": 16,
+     "year": 2017
+    },
+    {
+     "SR": "KAMMACHI-SREEDHAR K, 2017",
+     "title": "STANDARD-COMPLIANT MULTIVIEW VIDEO CODING AND STREAMING FOR VIRTUAL REALITY APPLICATIONS",
+     "cited_by": 16,
+     "year": 2017
+    }
+   ]
+  },
+  "P2": {
+   "docs": 36,
+   "cit": 856,
+   "cpd": 23.78,
+   "top": [
+    {
+     "SR": "MADEMLIS I, 2019, IEEE T BROADCAST",
+     "title": "HIGH-LEVEL MULTIPLE-UAV CINEMATOGRAPHY TOOLS FOR COVERING OUTDOOR EVENTS",
+     "cited_by": 92,
+     "year": 2019
+    },
+    {
+     "SR": "BONATTI R, 2020, J FIELD ROBOT",
+     "title": "AUTONOMOUS AERIAL CINEMATOGRAPHY IN UNSTRUCTURED ENVIRONMENTS WITH LEARNED ARTISTIC DECISION-MAKING",
+     "cited_by": 92,
+     "year": 2020
+    },
+    {
+     "SR": "BONATTI R, 2019, IEEE INT C INT ROBOT",
+     "title": "TOWARDS A ROBUST AERIAL CINEMATOGRAPHY PLATFORM: LOCALIZING AND TRACKING MOVING TARGETS IN UNSTRUCTURED ENVIRONMENTS",
+     "cited_by": 77,
+     "year": 2019
+    },
+    {
+     "SR": "JIANG HD, 2020, ACM T GRAPHIC",
+     "title": "EXAMPLE-DRIVEN VIRTUAL CINEMATOGRAPHY BY LEARNING CAMERA BEHAVIORS",
+     "cited_by": 56,
+     "year": 2020
+    },
+    {
+     "SR": "ALCANTARA A, 2021, ROBOT AUTON SYST",
+     "title": "OPTIMAL TRAJECTORY PLANNING FOR CINEMATOGRAPHY WITH MULTIPLE UNMANNED AERIAL VEHICLES",
+     "cited_by": 53,
+     "year": 2021
+    },
+    {
+     "SR": "ANWAR MS, 2020, ELECTRONICS-SWITZ",
+     "title": "EVALUATING THE FACTORS AFFECTING QOE OF 360-DEGREE VIDEOS AND CYBERSICKNESS LEVELS PREDICTIONS IN VIRTUAL REALITY",
+     "cited_by": 43,
+     "year": 2020
+    },
+    {
+     "SR": "MADEMLIS I, 2019, ACM COMPUT SURV",
+     "title": "AUTONOMOUS UAV CINEMATOGRAPHY: A TUTORIAL AND A FORMALIZED SHOT-TYPE TAXONOMY",
+     "cited_by": 42,
+     "year": 2019
+    },
+    {
+     "SR": "JIANG MJ, 2021, IEEE T INSTRUM MEAS",
+     "title": "500-FPS OMNIDIRECTIONAL VISUAL TRACKING USING THREE-AXIS ACTIVE VISION SYSTEM",
+     "cited_by": 41,
+     "year": 2021
+    },
+    {
+     "SR": "CHEN L, 2021",
+     "title": "PINPOINTFLY: AN EGOCENTRIC POSITION-CONTROL DRONE INTERFACE USING MOBILE AR",
+     "cited_by": 36,
+     "year": 2021
+    },
+    {
+     "SR": "ALCANTARA A, 2020, IEEE ACCESS",
+     "title": "AUTONOMOUS EXECUTION OF CINEMATOGRAPHIC SHOTS WITH MULTIPLE DRONES",
+     "cited_by": 34,
+     "year": 2020
+    },
+    {
+     "SR": "WANG F, 2019, LECT NOTES COMPUT SC",
+     "title": "SELF-SUPERVISED LEARNING OF DEPTH AND CAMERA MOTION FROM 360 VIDEOS",
+     "cited_by": 34,
+     "year": 2019
+    },
+    {
+     "SR": "HUANG C, 2019, PROC IEEE COMPUT SOC CONF COMPUT VIS PATTERN RECOGNIT",
+     "title": "LEARNING TO FILM FROM PROFESSIONAL HUMAN MOTION VIDEOS",
+     "cited_by": 31,
+     "year": 2019
+    }
+   ]
+  },
+  "P3": {
+   "docs": 48,
+   "cit": 239,
+   "cpd": 4.98,
+   "top": [
+    {
+     "SR": "AZZARELLI A, 2025, ARTIF INTELL REV",
+     "title": "INTELLIGENT CINEMATOGRAPHY: A REVIEW OF AI RESEARCH FOR CINEMATOGRAPHIC PRODUCTION",
+     "cited_by": 22,
+     "year": 2025
+    },
+    {
+     "SR": "ZHANG ZW, 2023, IEEE ROBOT AUTOM LET",
+     "title": "AUTO FILMER: AUTONOMOUS AERIAL VIDEOGRAPHY UNDER HUMAN INTERACTION",
+     "cited_by": 22,
+     "year": 2023
+    },
+    {
+     "SR": "MADEMLIS I, 2023, MULTIMED TOOLS APPL",
+     "title": "VISION-BASED DRONE CONTROL FOR AUTONOMOUS UAV CINEMATOGRAPHY",
+     "cited_by": 14,
+     "year": 2023
+    },
+    {
+     "SR": "LI Y, 2025, PROC AAAI CONF ARTIF INTELL",
+     "title": "IMAGE CONDUCTOR: PRECISION CONTROL FOR INTERACTIVE VIDEO SYNTHESIS",
+     "cited_by": 12,
+     "year": 2025
+    },
+    {
+     "SR": "MOHAMADI HE, 2022, ENG APPL ARTIF INTEL",
+     "title": "HEURISTIC-DRIVEN STRATEGY FOR BOOSTING AERIAL PHOTOGRAPHY WITH MULTI-UAV-AIDED INTERNET-OF-THINGS PLATFORMS",
+     "cited_by": 11,
+     "year": 2022
+    },
+    {
+     "SR": "JIANG HD, 2024, COMPUT GRAPH FORUM",
+     "title": "CINEMATOGRAPHIC CAMERA DIFFUSION MODEL",
+     "cited_by": 10,
+     "year": 2024
+    },
+    {
+     "SR": "SAYED M, 2022, ACM T GRAPHIC",
+     "title": "LOOKOUT! INTERACTIVE CAMERA GIMBAL CONTROLLER FOR FILMING LONG TAKES",
+     "cited_by": 10,
+     "year": 2022
+    },
+    {
+     "SR": "HUANG C, 2022, IEEE T PATTERN ANAL",
+     "title": "ONE-SHOT IMITATION DRONE FILMING OF HUMAN MOTION VIDEOS",
+     "cited_by": 10,
+     "year": 2022
+    },
+    {
+     "SR": "XING J, 2025",
+     "title": "MOTIONCANVAS: CINEMATIC SHOT DESIGN WITH CONTROLLABLE IMAGE-TO-VIDEO GENERATION",
+     "cited_by": 10,
+     "year": 2025
+    },
+    {
+     "SR": "PITAS I, 2022",
+     "title": "AUTONOMOUS UAV CINEMATOGRAPHY",
+     "cited_by": 9,
+     "year": 2022
+    },
+    {
+     "SR": "SCHNEIDER M, 2025, CHEM - EUR J",
+     "title": "WORLDEXPLORER: TOWARDS GENERATING FULLY NAVIGABLE 3D SCENES",
+     "cited_by": 9,
+     "year": 2025
+    },
+    {
+     "SR": "REGENSKY A, 2023, IEEE ACCESS",
+     "title": "MULTI-MODEL MOTION PREDICTION FOR 360-DEGREE VIDEO COMPRESSION",
+     "cited_by": 8,
+     "year": 2023
+    }
+   ]
+  }
+ },
+ "p3_vs_p2": 33.33,
+ "countries_n": 36,
+ "docs_with_country": 114,
+ "intl_docs": 30,
+ "latam": [
+  {
+   "country": "BRAZIL",
+   "count": 1,
+   "count_pct": 0.8695652173913043,
+   "citation_count": 14,
+   "citation_pct": 0.8092485549132948,
+   "Q1": 0,
+   "Q2": 0,
+   "Q3": 0,
+   "Q4": 0
+  }
+ ],
+ "t2_top": [
+  {
+   "country": "UNITED STATES",
+   "count": 28,
+   "count_pct": 24.347826086956523,
+   "citation_count": 661,
+   "citation_pct": 38.20809248554913,
+   "Q1": 10,
+   "Q2": 1,
+   "Q3": 0,
+   "Q4": 0
+  },
+  {
+   "country": "CHINA",
+   "count": 19,
+   "count_pct": 16.52173913043478,
+   "citation_count": 299,
+   "citation_pct": 17.283236994219653,
+   "Q1": 10,
+   "Q2": 2,
+   "Q3": 0,
+   "Q4": 0
+  },
+  {
+   "country": "GERMANY",
+   "count": 14,
+   "count_pct": 12.173913043478262,
+   "citation_count": 209,
+   "citation_pct": 12.080924855491329,
+   "Q1": 3,
+   "Q2": 2,
+   "Q3": 0,
+   "Q4": 0
+  },
+  {
+   "country": "CANADA",
+   "count": 8,
+   "count_pct": 6.956521739130435,
+   "citation_count": 91,
+   "citation_pct": 5.2601156069364166,
+   "Q1": 4,
+   "Q2": 1,
+   "Q3": 0,
+   "Q4": 0
+  },
+  {
+   "country": "UNITED KINGDOM",
+   "count": 8,
+   "count_pct": 6.956521739130435,
+   "citation_count": 53,
+   "citation_pct": 3.0635838150289016,
+   "Q1": 2,
+   "Q2": 3,
+   "Q3": 0,
+   "Q4": 0
+  },
+  {
+   "country": "GREECE",
+   "count": 7,
+   "count_pct": 6.086956521739131,
+   "citation_count": 179,
+   "citation_pct": 10.346820809248555,
+   "Q1": 3,
+   "Q2": 1,
+   "Q3": 0,
+   "Q4": 0
+  },
+  {
+   "country": "FRANCE",
+   "count": 6,
+   "count_pct": 5.217391304347826,
+   "citation_count": 171,
+   "citation_pct": 9.884393063583815,
+   "Q1": 4,
+   "Q2": 0,
+   "Q3": 0,
+   "Q4": 0
+  },
+  {
+   "country": "SOUTH KOREA",
+   "count": 6,
+   "count_pct": 5.217391304347826,
+   "citation_count": 73,
+   "citation_pct": 4.219653179190751,
+   "Q1": 3,
+   "Q2": 0,
+   "Q3": 0,
+   "Q4": 0
+  },
+  {
+   "country": "ITALY",
+   "count": 5,
+   "count_pct": 4.3478260869565215,
+   "citation_count": 163,
+   "citation_pct": 9.421965317919074,
+   "Q1": 2,
+   "Q2": 1,
+   "Q3": 1,
+   "Q4": 0
+  },
+  {
+   "country": "SPAIN",
+   "count": 5,
+   "count_pct": 4.3478260869565215,
+   "citation_count": 112,
+   "citation_pct": 6.473988439306359,
+   "Q1": 2,
+   "Q2": 0,
+   "Q3": 0,
+   "Q4": 1
+  },
+  {
+   "country": "SINGAPORE",
+   "count": 4,
+   "count_pct": 3.4782608695652173,
+   "citation_count": 106,
+   "citation_pct": 6.127167630057803,
+   "Q1": 1,
+   "Q2": 0,
+   "Q3": 0,
+   "Q4": 0
+  },
+  {
+   "country": "INDONESIA",
+   "count": 4,
+   "count_pct": 3.4782608695652173,
+   "citation_count": 29,
+   "citation_pct": 1.676300578034682,
+   "Q1": 0,
+   "Q2": 0,
+   "Q3": 0,
+   "Q4": 0
+  },
+  {
+   "country": "SWITZERLAND",
+   "count": 3,
+   "count_pct": 2.608695652173913,
+   "citation_count": 197,
+   "citation_pct": 11.38728323699422,
+   "Q1": 1,
+   "Q2": 0,
+   "Q3": 0,
+   "Q4": 0
+  },
+  {
+   "country": "PORTUGAL",
+   "count": 3,
+   "count_pct": 2.608695652173913,
+   "citation_count": 108,
+   "citation_pct": 6.242774566473988,
+   "Q1": 2,
+   "Q2": 0,
+   "Q3": 0,
+   "Q4": 0
+  }
+ ],
+ "switzerland": [
+  {
+   "country": "SWITZERLAND",
+   "count": 3,
+   "count_pct": 2.608695652173913,
+   "citation_count": 197,
+   "citation_pct": 11.38728323699422,
+   "Q1": 1,
+   "Q2": 0,
+   "Q3": 0,
+   "Q4": 0
+  }
+ ],
+ "us_or_china_docs": 42,
+ "us_or_china_pct": 36.52,
+ "sources_n": 82,
+ "sources_single": 68,
+ "t3_top": [
+  {
+   "journal": "ACM TRANSACTIONS ON GRAPHICS",
+   "ISSN": "07300301",
+   "WoS": 7,
+   "Scopus": 8,
+   "Total": 8,
+   "citations": 335,
+   "SJR": 2.965,
+   "H index": 264.0,
+   "SJR Best Quartile": "Q1",
+   "SJR_year": 2025.0
+  },
+  {
+   "journal": "LECTURE NOTES IN COMPUTER SCIENCE (INCLUDING SUBSERIES LECTURE NOTES IN ARTIFICIAL INTELLIGENCE AND LECTURE NOTES IN BIOINFORMATICS)",
+   "ISSN": "03029743",
+   "WoS": 0,
+   "Scopus": 6,
+   "Total": 6,
+   "citations": 57,
+   "SJR": 0.352,
+   "H index": 499.0,
+   "SJR Best Quartile": "Q2",
+   "SJR_year": 2025.0
+  },
+  {
+   "journal": "CONFERENCE ON HUMAN FACTORS IN COMPUTING SYSTEMS - PROCEEDINGS",
+   "ISSN": "T:CONFERENCE ON HUMAN FACTORS IN COMPUTING SYSTEMS - PROCEEDINGS",
+   "WoS": 0,
+   "Scopus": 5,
+   "Total": 5,
+   "citations": 48,
+   "SJR": NaN,
+   "H index": NaN,
+   "SJR Best Quartile": NaN,
+   "SJR_year": NaN
+  },
+  {
+   "journal": "IEEE INTERNATIONAL CONFERENCE ON INTELLIGENT ROBOTS AND SYSTEMS",
+   "ISSN": "21530858",
+   "WoS": 0,
+   "Scopus": 4,
+   "Total": 4,
+   "citations": 81,
+   "SJR": 0.681,
+   "H index": 160.0,
+   "SJR Best Quartile": "-",
+   "SJR_year": 2025.0
+  },
+  {
+   "journal": "IEEE ACCESS",
+   "ISSN": "21693536",
+   "WoS": 3,
+   "Scopus": 2,
+   "Total": 3,
+   "citations": 48,
+   "SJR": 0.849,
+   "H index": 290.0,
+   "SJR Best Quartile": "Q1",
+   "SJR_year": 2025.0
+  },
+  {
+   "journal": "ICASSP, IEEE INTERNATIONAL CONFERENCE ON ACOUSTICS, SPEECH AND SIGNAL PROCESSING - PROCEEDINGS",
+   "ISSN": "15206149",
+   "WoS": 0,
+   "Scopus": 3,
+   "Total": 3,
+   "citations": 20,
+   "SJR": NaN,
+   "H index": NaN,
+   "SJR Best Quartile": NaN,
+   "SJR_year": NaN
+  },
+  {
+   "journal": "ADVANCES IN NEURAL INFORMATION PROCESSING SYSTEMS",
+   "ISSN": "10495258",
+   "WoS": 0,
+   "Scopus": 3,
+   "Total": 3,
+   "citations": 4,
+   "SJR": 1.884,
+   "H index": 415.0,
+   "SJR Best Quartile": "-",
+   "SJR_year": 2025.0
+  },
+  {
+   "journal": "ACM INTERNATIONAL CONFERENCE PROCEEDING SERIES",
+   "ISSN": "T:ACM INTERNATIONAL CONFERENCE PROCEEDING SERIES",
+   "WoS": 0,
+   "Scopus": 3,
+   "Total": 3,
+   "citations": 2,
+   "SJR": NaN,
+   "H index": NaN,
+   "SJR Best Quartile": NaN,
+   "SJR_year": NaN
+  },
+  {
+   "journal": "IEEE ROBOTICS AND AUTOMATION LETTERS",
+   "ISSN": "23773766",
+   "WoS": 2,
+   "Scopus": 2,
+   "Total": 2,
+   "citations": 187,
+   "SJR": 1.481,
+   "H index": 129.0,
+   "SJR Best Quartile": "Q1",
+   "SJR_year": 2025.0
+  },
+  {
+   "journal": "MULTIMEDIA TOOLS AND APPLICATIONS",
+   "ISSN": "13807501",
+   "WoS": 2,
+   "Scopus": 2,
+   "Total": 2,
+   "citations": 15,
+   "SJR": 0.777,
+   "H index": 116.0,
+   "SJR Best Quartile": "Q1",
+   "SJR_year": 2025.0
+  },
+  {
+   "journal": "COMPUTER GRAPHICS FORUM",
+   "ISSN": "01677055",
+   "WoS": 1,
+   "Scopus": 2,
+   "Total": 2,
+   "citations": 13,
+   "SJR": 0.788,
+   "H index": 148.0,
+   "SJR Best Quartile": "Q1",
+   "SJR_year": 2025.0
+  },
+  {
+   "journal": "PROCEEDINGS OF THE ACM SYMPOSIUM ON VIRTUAL REALITY SOFTWARE AND TECHNOLOGY, VRST",
+   "ISSN": "T:PROCEEDINGS OF THE ACM SYMPOSIUM ON VIRTUAL REALITY SOFTWARE AND TECHNOLOGY, VRST",
+   "WoS": 0,
+   "Scopus": 2,
+   "Total": 2,
+   "citations": 10,
+   "SJR": NaN,
+   "H index": NaN,
+   "SJR Best Quartile": NaN,
+   "SJR_year": NaN
+  },
+  {
+   "journal": "JOURNAL OF REAL-TIME IMAGE PROCESSING",
+   "ISSN": "18618200",
+   "WoS": 2,
+   "Scopus": 2,
+   "Total": 2,
+   "citations": 3,
+   "SJR": 0.578,
+   "H index": 47.0,
+   "SJR Best Quartile": "Q2",
+   "SJR_year": 2025.0
+  },
+  {
+   "journal": "PROCEEDINGS OF SPIE - THE INTERNATIONAL SOCIETY FOR OPTICAL ENGINEERING",
+   "ISSN": "0277786X",
+   "WoS": 0,
+   "Scopus": 2,
+   "Total": 2,
+   "citations": 3,
+   "SJR": 0.146,
+   "H index": 199.0,
+   "SJR Best Quartile": "-",
+   "SJR_year": 2025.0
+  },
+  {
+   "journal": "IEEE TRANSACTIONS ON BROADCASTING",
+   "ISSN": "00189316",
+   "WoS": 1,
+   "Scopus": 1,
+   "Total": 1,
+   "citations": 92,
+   "SJR": 0.962,
+   "H index": 92.0,
+   "SJR Best Quartile": "Q1",
+   "SJR_year": 2025.0
+  },
+  {
+   "journal": "JOURNAL OF FIELD ROBOTICS",
+   "ISSN": "15564959",
+   "WoS": 1,
+   "Scopus": 1,
+   "Total": 1,
+   "citations": 92,
+   "SJR": 1.075,
+   "H index": 120.0,
+   "SJR Best Quartile": "Q1",
+   "SJR_year": 2025.0
+  }
+ ],
+ "sources_with_2": 6
+}
